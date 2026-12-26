@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EEE Library | Ajmal Ahmed Shakib</title>
+<meta name="description" content="Free CUET EEE course materials: notes, books, sessional files and question banks for every level and term.">
+<link rel="icon" href="assets/img/portrait.jpg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<main>
+
+<section class="page-hero" style="--img:url('img/powerlines.jpg')">
+  <div class="wrap">
+    <span class="kicker">For CUET EEE students</span>
+    <h1>📚 EEE Library</h1>
+    <p>Notes, books, sessional files and question banks for every term, collected so juniors can begin their journey in Electrical and Electronic Engineering with less friction.</p>
+    <div class="cta">
+      <a class="btn gold" href="https://drive.google.com/file/d/1iSllzsMoTM1Nv1XDXONFO8vzxx8kzWCg/view?usp=drive_link">CUET EEE syllabus</a>
+      <a class="btn glass" href="https://drive.google.com/drive/folders/1zw2bte8-KEqiXUkElme-6AVBtu4HoEZc?usp=drive_link">Circuit books with solutions</a>
+      <a class="btn glass" href="https://youtube.com/playlist?list=PLM3OZrlLZGFvTpWW0CVmV6vXPAH_0fhMy">▶ DC circuit videos</a>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Course materials</span>
+      <h2>Courses by term</h2>
+      <p>Each link opens the course's Google Drive folder. From Level 3 onward, sessional (lab) files are inside each subject folder.</p>
+    </div>
+    <div class="term-grid" id="terms"></div>
+  </div>
+</section>
+
+<section class="block alt">
+  <div class="wrap split rev">
+    <div class="reveal">
+      <div class="sec-head" style="margin-bottom:18px"><span class="kicker">Start here</span><h2>Recommended circuit books</h2></div>
+      <ul>
+        <li><i>Fundamentals of Electric Circuits</i>, Alexander &amp; Sadiku (4th ed.)</li>
+        <li><i>Introductory Circuit Analysis</i>, Robert L. Boylestad (10th &amp; 11th ed.)</li>
+        <li><i>A Textbook of Electrical Technology</i>, B. L. Theraja (all volumes)</li>
+        <li><i>Electric Circuits</i>, Nilsson &amp; Riedel (9th ed.)</li>
+        <li><i>Engineering Circuit Analysis</i>, William H. Hayt Jr. (8th ed.)</li>
+      </ul>
+    </div>
+    <div class="skill reveal">
+      <div class="ico">🙏</div>
+      <h3>Special thanks</h3>
+      <p>Sawrav Turjo (1802039), Toukir Shah (1802044), Arafat Alam Jion (1802025), Somrat, Pratik Arif, Shoayeb Islam and many others for their extraordinary notes, and Shakibur Rahman (1902088) for collecting and sharing the latest content.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+const D = id => `https://drive.google.com/drive/folders/${id}?usp=drive_link`;
+const F = id => `https://drive.google.com/file/d/${id}/view?usp=drive_link`;
+const terms = [
+  ["Level 1 Term 1", [
+    ["Electrical Circuit I", "EEE-111", D("1CwMgUTHa5OgYw37ZAiDYCoLBmhx2lIrV")],
+    ["Engineering Physics", "PHY-121", D("12LTbY1BKQovBaS-CLQC_EkMuv4ILxYlR")],
+    ["Differential Equations & Matrices", "MATH-123", D("15lsAw1_pkQ1SX93HAfDNqDH1JGq2AKW9")],
+    ["Differential & Integral Calculus", "MATH-121", D("19XIIAfEGFx7A-rcjr0pcfiEA3-aPkGs4")],
+    ["Engineering Economics & Sociology", "HUM-121", D("10bbWA-k9bRy5rABQLPL_grY-CEldClcJ")],
+    ["All Sessional Courses (Lab)", "", D("1GUdk9k4z5gywNANHRcSuPafUOrjkV2u3")],
+  ]],
+  ["Level 1 Term 2", [
+    ["Electrical Circuit II", "", D("1jG7Lc5pMSY-TuTirPBR7dRHmT091r1SQ")],
+    ["Computing Methods for Engineering Analysis", "", D("1jRIq4pwedd3R26ionPacCFzrtMwM7vyu")],
+    ["Chemistry", "", D("1juVZf3CEvJ61j1EFxn-R7c34PdB5jgCS")],
+    ["Vector Analysis, Complex Variables & Linear Algebra", "", D("1jYUJn2FfFrnJR0lJ5aCDs-W3m_LvQ_UQ")],
+    ["English", "", D("1jU2gjstMn_RRff8a0QVSG4yeBo2IkpBT")],
+    ["All Sessional Courses (Lab)", "", D("1atasfu20J75DNKy1BY7MS8wofWkPC48T")],
+  ]],
+  ["Level 2 Term 1", [
+    ["Electronics I", "", D("1vT9zKRxAnPXhyy3pl2wgbXVXSXqQC7LY")],
+    ["Electrical Machines I", "", D("1MEjNFoltw06zD2jhL6oYODVUOHCd2XUD")],
+    ["Signals and Systems", "", D("1vFn76TSeq_EUN9ExHRhrZcUbp5J1KJG1")],
+    ["Engineering Statistics", "", D("1EFSknF9mJ6GzSBMygRzE8ZGcf56YgQbl")],
+    ["Engineering Ethics & Entrepreneurship", "", D("1M25Ok9apEuDsCjyy6TMasuc9-86DZQUt")],
+    ["All Sessional Courses (Lab)", "", D("1hERw_83ukXuaNTInE4kkeB27VVbWo3Gg")],
+    ["Question Bank", "", D("1K0Ho7GIcG1_ZyExH8iyBHi-PUZF8EnCs")],
+  ]],
+  ["Level 2 Term 2", [
+    ["Electronics II", "", D("1q6IJv2He-QpPGoBXb9TDbNjRuLYcF4qY")],
+    ["Electrical Machines II", "", D("1DFbCK_3MZfyLIimoFgjfl_1vHrMJw6kc")],
+    ["Electromagnetic Fields", "", D("1CxlL5JBZUyRqx69Jxq_jaGghl_X5Zrqr")],
+    ["Fundamentals of Mechanical Engineering", "", D("1LtAexNjVx4CdvHyBSdnP-EXFj051LEdX")],
+    ["Financial & Managerial Accounting", "", D("1-U_QNusWHt-h4GivFbomcHS5-aAb-wOI")],
+    ["All Sessional Courses (Lab)", "", D("1_LYCTFGX4FULCcUDPlpJPKogj-WMEB5S")],
+    ["Question Bank", "", D("1_Myrp0InI2Hqa_Hfag1DO9ZwhpQHBnCv")],
+  ]],
+  ["Level 3 Term 1", [
+    ["Digital Electronics", "", D("1s8scc1Az4pWds8wuLSrDaccB9ew2yj4z")],
+    ["Measurement & Instrumentation", "EEE-353", D("1sjF2i_ly5eKkUb5n7OkwzIaSB4plFYrp")],
+    ["Microwave & Antenna Engineering", "", D("1fhLoI9FSiLtE-IptfXjJs8MYJ1QAM4UW")],
+    ["Power Transmission & Distribution", "", D("1e0mJh2Fyi3XRF9OtnVDHmQbXD4Y80M3i")],
+    ["Control Systems", "", D("1PTSSYsw469peZQviM56e9vIyazfIfraH")],
+    ["Question Bank", "", D("1sNgwUc-TE9F-OidJTT_qoG4wip0JKOIz")],
+    ["19 Batch Term Final Questions", "PDF", F("1ILIAicuUzbt8xK4EKV3E4lkxh59YMg6G")],
+  ]],
+  ["Level 3 Term 2", [
+    ["Power Electronics", "EEE-361", D("1Ya8WPS46P0afF7K_MJtBFXl0u-ijGja6")],
+    ["Microprocessor & Interfacing", "EEE-363", D("10JJFHsb4doGbHa3QRK4PoEKnXFiPllx2")],
+    ["Digital Signal Processing", "EEE-365", D("1CwioyRCCApAeexacKPT118_iHmu1BMqv")],
+    ["Electronic Communication", "EEE-367", D("1dp0uKrhf1YtyAhj1Q9BzfiWi4H-ejSKa")],
+    ["Semiconductor Physics & Devices", "EEE-369", D("1gBmSRZqRd3BK0sFC9y1HccdmdepF0L1v")],
+    ["Question Bank", "", D("1shc0r-n5Y3S9gdcYBqd5PNhUk0UmwZ6P")],
+    ["19 Batch Term Final Questions", "PDF", F("1SoKwIie5lWHeYIiNqh5e-3YTvINE2Tlf")],
+  ]],
+  ["Level 4 Term 1", [
+    ["Power System Analysis", "EEE-371", D("1BpqfWDYjwvRuZm1Pb_cOq3QiHQoEjgh4")],
+    ["Telecommunication Engineering", "EEE-373", D("1ImThelQ9HD1ygns5BilNNjYuifOyuITz")],
+    ["VLSI Technology", "EEE-375", D("1zM4ZPvedJuA85WsCgbqyihQRBEvD1i4c")],
+    ["Biomedical Engineering", "EEE-327", D("1pUe12n0t2eb77ikvdr2MRQ-J2kUVFmZz")],
+    ["Question Bank", "", D("194dqbR62pnTipTLr9GkiaB2tWSpNDktz")],
+    ["17 Batch Questions", "PDF", F("1t67EyrtClHW0Jyh0AKnFja1wF3KrbctU")],
+    ["18 Batch Questions", "PDF", F("1VLy8fleQCw5eEDMLNWjv081Cfa6Hw-TN")],
+  ]],
+  ["Level 4 Term 2", []],
+];
+const icon = t => /question/i.test(t) ? "📝" : /sessional/i.test(t) ? "🧪" : "📘";
+document.getElementById("terms").innerHTML = terms.map(([name, items]) => `
+  <div class="term">
+    <div class="term-head"><h3>${name}</h3><span>${items.length ? items.length + " resources" : "Coming soon"}</span></div>
+    ${items.length ? `<ul class="course-list">${items.map(([t, code, href]) =>
+      `<li><a href="${href}" target="_blank" rel="noopener"><span class="ic">${icon(t)}</span><span>${t}</span><span class="code">${code}</span></a></li>`).join("")}</ul>`
+      : `<p class="muted" style="padding:18px 22px;margin:0">Materials for this term will be added soon.</p>`}
+  </div>`).join("");
+</script>
+</body>
+</html>
