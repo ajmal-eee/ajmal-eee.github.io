@@ -9,7 +9,7 @@
 <meta property="og:description" content="A curious and creative soul, striving to transform the world through innovation.">
 <meta property="og:image" content="assets/img/portrait.jpg">
 <link rel="icon" href="assets/img/portrait.jpg">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=2">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Ajmal Ahmed Shakib","jobTitle":"Lecturer","worksFor":{"@type":"CollegeOrUniversity","name":"Chittagong University of Engineering and Technology"},"email":"mailto:ajmal.ahmed1898@gmail.com","sameAs":["https://scholar.google.com/citations?user=5PDAMQUAAAAJ","https://www.linkedin.com/in/ajmal-ahmed-shakib-0a03a8274","https://www.youtube.com/@ajmalahmedshakib"]}
 </script>
@@ -41,8 +41,6 @@
     </div>
     <div class="portrait">
       <img src="assets/img/portrait.jpg" alt="Portrait of Ajmal Ahmed Shakib">
-      <div class="badge b1"><b>1st</b> of 180<br>B.Sc. class rank</div>
-      <div class="badge b2">🏆 National<br>Champion</div>
     </div>
   </div>
 </section>
@@ -95,8 +93,8 @@
       <div class="news-card reveal"><span class="date">2025</span><p>📝 Journal article in <i>Discover Internet of Things</i> on IoT-based non-invasive diabetes detection. <a href="research.html">Read →</a></p></div>
       <div class="news-card reveal"><span class="date">Jul 2024</span><p>💼 Joined Dhaka International University as a Lecturer, Dept. of EEE.</p></div>
       <div class="news-card reveal"><span class="date">2024</span><p>📝 Egg-incubator paper presented at <b>iCACCESS 2024</b> (IEEE).</p></div>
+      <div class="news-card reveal"><span class="date">Dec 2023</span><p>🏆 Champion, Undergraduate Project Video Contest at <b>Student LED-Con 2023</b>, Cox's Bazar.</p></div>
       <div class="news-card reveal"><span class="date">Oct 2023</span><p>🥇 CUET Alumni Association Merit Award for the highest CGPA in the department.</p></div>
-      <div class="news-card reveal"><span class="date">2023</span><p>🏆 Champion, Undergraduate Project Video Contest at International Student LED-Con 2023.</p></div>
     </div>
   </div>
 </section>
@@ -165,25 +163,41 @@
       <span class="kicker">Academics</span>
       <h2>Education</h2>
     </div>
-    <div class="edu-grid">
-      <div class="edu reveal">
-        <img src="assets/img/logo-cuet.jpg" alt="">
-        <div><h3>M.Sc. Engineering in EEE</h3><div class="muted">CUET · 2024 – present</div></div>
+    <div class="timeline">
+      <div class="t-item reveal">
+        <img class="t-logo" src="assets/img/logo-cuet.jpg" alt="CUET logo">
+        <div class="t-card">
+          <div class="when">2024 – PRESENT</div>
+          <h3>M.Sc. Engineering in EEE</h3>
+          <div class="org">Chittagong University of Engineering and Technology (CUET)</div>
+        </div>
       </div>
-      <div class="edu reveal">
-        <img src="assets/img/logo-cuet.jpg" alt="">
-        <div><h3>B.Sc. in EEE</h3><div class="muted">CUET · 2019 – 2024</div>
-          <div class="score"><span>CGPA 3.90 / 4.00</span><span>🥇 1st of 180</span></div></div>
+      <div class="t-item reveal">
+        <img class="t-logo" src="assets/img/logo-cuet.jpg" alt="CUET logo">
+        <div class="t-card">
+          <div class="when">FEB 2019 – MAY 2024</div>
+          <h3>B.Sc. Engineering in EEE</h3>
+          <div class="org">Chittagong University of Engineering and Technology (CUET)</div>
+          <div class="score"><span>CGPA 3.90 / 4.00</span><span>🥇 1st of 180</span></div>
+        </div>
       </div>
-      <div class="edu reveal">
-        <div style="font-size:40px;text-align:center">🎓</div>
-        <div><h3>Higher Secondary Certificate</h3><div class="muted">Gurudayal Govt. College, Kishoreganj · 2018</div>
-          <div class="score"><span>GPA 4.92 / 5.00</span></div></div>
+      <div class="t-item reveal">
+        <div class="t-logo t-icon">🎓</div>
+        <div class="t-card">
+          <div class="when">2018</div>
+          <h3>Higher Secondary Certificate</h3>
+          <div class="org">Gurudayal Govt. College, Kishoreganj</div>
+          <div class="score"><span>GPA 4.92 / 5.00</span></div>
+        </div>
       </div>
-      <div class="edu reveal">
-        <div style="font-size:40px;text-align:center">🏫</div>
-        <div><h3>Secondary School Certificate</h3><div class="muted">Jalalpur Union High School, Kishoreganj · 2016</div>
-          <div class="score"><span>GPA 5.00 / 5.00</span></div></div>
+      <div class="t-item reveal">
+        <div class="t-logo t-icon">🏫</div>
+        <div class="t-card">
+          <div class="when">2016</div>
+          <h3>Secondary School Certificate</h3>
+          <div class="org">Jalalpur Union High School, Kishoreganj</div>
+          <div class="score"><span>GPA 5.00 / 5.00</span></div>
+        </div>
       </div>
     </div>
   </div>
@@ -199,27 +213,29 @@
     <div class="feature reveal">
       <div class="media"><img src="assets/img/merit-award.jpg" alt="Receiving the Merit Award from the Vice-Chancellor of CUET"></div>
       <div class="body">
-        <span class="ribbon">15 October 2023</span>
-        <h3>CUET Alumni Association Merit Award</h3>
-        <p>Recognised for securing the highest CGPA in the department, received from the honourable Vice-Chancellor at the Alumni Association scholarship programme.</p>
-        <p><a href="https://www.newagebd.net/article/215069/cuet-alumni-distribute-scholarship">Read the New Age coverage →</a></p>
+        <span class="ribbon">October 2023 · Merit Award</span>
+        <h3>CUET Alumni Association Merit Award 2023</h3>
+        <p>Awarded for outstanding academic performance and for securing the highest CGPA in the 18 Batch of the Department of EEE, CUET. Received from the honourable Vice-Chancellor.</p>
+        <p><a href="https://cdn.cuet.ac.bd/storage/appcuet/websites/App-Admin-Achievements-Awards/9da2a4b83130411c642e04bb9c34b87f.pdf">View certificate →</a><br><a href="https://www.newagebd.net/article/215069/cuet-alumni-distribute-scholarship">Read the New Age coverage →</a></p>
       </div>
     </div>
     <div class="feature flip reveal">
-      <div class="media"><img src="assets/img/incubator.jpg" alt="The EGG GROW automatic egg incubator" style="object-position:center 20%"></div>
+      <div class="media"><img src="assets/img/ledcon-2023-certificate.jpg" alt="Champion certificate, Undergraduate Project Video Contest, International Student LED-Con 2023" style="object-fit:contain;background:#fff"></div>
       <div class="body">
-        <span class="ribbon">2021 · National Champion</span>
-        <h3>Project Showcasing, IEEE CUET WIE Affinity Group</h3>
-        <p>Team <b>EGG GROW</b> won the national championship with a cost-effective, fully automatic egg incubator built from wood and locally available materials.</p>
-        <p><a href="projects.html#incubator">See the project →</a></p>
+        <span class="ribbon">December 2023 · Champion</span>
+        <h3>Undergraduate Project Video Contest, Student LED-Con 2023</h3>
+        <p>Champion at the International Student-LED Conference, organised by the IEEE Bangladesh Section in Cox's Bazar. The winning project was an <b>IoT-based health monitoring system</b> that tracked heart rate, pulse, SpO₂ and body temperature remotely in real time, and sent alerts when a reading was abnormal.</p>
+        <p><a href="https://cdn.cuet.ac.bd/storage/appcuet/websites/App-Admin-Achievements-Awards/ce93a1946fa81e05d5400f358ce33bfb.pdf">View certificate →</a></p>
       </div>
     </div>
     <div class="feature reveal">
-      <div class="media"><img src="assets/img/egg-grow-winner.jpg" alt="Team EGG GROW, Project Video Contest winner"></div>
+      <div class="media duo"><img src="assets/img/incubator.jpg" alt="The EGG GROW automatic egg incubator" style="object-position:center 8%"><img src="assets/img/egg-grow-winner.jpg" alt="Team EGG GROW, Tech Spark Project Video Contest winner" style="object-position:center 59%"></div>
       <div class="body">
-        <span class="ribbon">2023 · Champion</span>
-        <h3>Undergraduate Project Video Contest</h3>
-        <p>Team <b>EGG GROW</b> was crowned champion of the Undergraduate Project Video Contest at the International Student LED-Con 2023.</p>
+        <span class="ribbon">2021 · National Champion</span>
+        <h3>Project Video Contest, Tech Spark 2021</h3>
+        <p>Team <b>EGG GROW</b> won 1st place among university teams from across Bangladesh with a cost-effective, fully automatic egg incubator built from wood and locally available materials.</p>
+        <p class="muted">A national event organised by the IEEE CUET WIE Affinity Group Student Branch and powered by Giga Tech.</p>
+        <p><a href="projects.html#incubator">See the project →</a><br><a href="https://cdn.cuet.ac.bd/storage/appcuet/websites/App-Admin-Achievements-Awards/39fb6527dd4503c8c10c62a2fc7488d9.pdf">View certificate →</a></p>
       </div>
     </div>
   </div>
