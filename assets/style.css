@@ -87,10 +87,6 @@ nav.main a[aria-current="page"] { color: var(--navy); background: var(--gold); }
 .portrait::before { content: ""; position: absolute; inset: -14px; border-radius: 50%; border: 2px dashed rgba(224,165,38,.55); animation: spin 40s linear infinite; }
 .portrait::after { content: ""; position: absolute; inset: 18px -18px -18px 18px; border-radius: 50%; background: linear-gradient(135deg, var(--gold), transparent 70%); opacity: .35; z-index: -1; }
 .portrait img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; border: 6px solid rgba(255,255,255,.95); box-shadow: 0 30px 60px -20px rgba(0,0,0,.6); }
-.badge { position: absolute; background: #fff; color: var(--navy); border-radius: 14px; padding: 10px 14px; font-size: 13px; font-weight: 600; box-shadow: var(--shadow); display: flex; gap: 8px; align-items: center; line-height: 1.25; }
-.badge b { font: 700 22px var(--serif); color: var(--accent); }
-.badge.b1 { left: -30px; bottom: 50px; }
-.badge.b2 { right: -24px; top: 34px; }
 @keyframes spin { to { transform: rotate(360deg); } }
 @media (max-width: 900px) {
   .hero { padding: 120px 0 90px; }
@@ -98,7 +94,6 @@ nav.main a[aria-current="page"] { color: var(--navy); background: var(--gold); }
   .hero .portrait { order: -1; width: 240px; }
   .kicker, .cta, .social { justify-content: center; }
   .hero .tagline { margin-inline: auto; }
-  .badge { display: none; }
 }
 
 /* Page hero (inner pages) */
@@ -160,19 +155,19 @@ h3 { font: 600 20px/1.3 var(--serif); margin: 0 0 6px; }
 .t-card .org { color: var(--muted); font-size: 15px; }
 .t-card p { margin: 10px 0 0; }
 
-/* Education */
-.edu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-.edu { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: grid; grid-template-columns: 58px 1fr; gap: 18px; align-items: start; }
-.edu img { width: 58px; height: 58px; object-fit: contain; }
-.edu .score { display: inline-flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
-.edu .score span { background: var(--gold-soft); padding: 3px 10px; border-radius: 8px; font-size: 14px; font-weight: 600; }
-@media (max-width: 760px) { .edu-grid { grid-template-columns: 1fr; } }
+/* Education (uses the timeline) */
+.t-icon { display: grid; place-items: center; font-size: 26px; }
+.score { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+.score span { background: var(--gold-soft); padding: 3px 10px; border-radius: 8px; font-size: 14px; font-weight: 600; }
 
 /* Feature (photo + text) */
 .feature { display: grid; grid-template-columns: 1fr 1fr; gap: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 24px; overflow: hidden; box-shadow: var(--shadow); }
 .feature + .feature { margin-top: 30px; }
 .feature .media { position: relative; min-height: 360px; }
 .feature .media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.feature .media.duo { min-height: 480px; }
+.feature .media.duo img { height: 50%; bottom: auto; }
+.feature .media.duo img + img { top: 50%; border-top: 4px solid var(--surface); }
 .feature .media iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .feature .body { padding: 40px; }
 .feature.flip .media { order: 2; }
