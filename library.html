@@ -7,6 +7,7 @@
 <meta name="description" content="Free CUET EEE course materials: notes, books, sessional files and question banks for every level and term.">
 <link rel="icon" href="assets/img/portrait.jpg">
 <link rel="stylesheet" href="assets/style.css">
+<style>.course-list .soon { display: flex; align-items: center; gap: 12px; padding: 10px 12px; color: var(--muted); } .course-list .code { white-space: nowrap; }</style>
 <script src="assets/site.js" defer></script>
 </head>
 <body>
@@ -61,6 +62,7 @@
 <script>
 const D = id => `https://drive.google.com/drive/folders/${id}?usp=drive_link`;
 const F = id => `https://drive.google.com/file/d/${id}/view?usp=drive_link`;
+const SOON = ""; // no working folder yet: shown as "Coming soon"
 const terms = [
   ["Level 1 Term 1", [
     ["Electrical Circuit I", "EEE-111", D("1CwMgUTHa5OgYw37ZAiDYCoLBmhx2lIrV")],
@@ -76,7 +78,7 @@ const terms = [
     ["Chemistry", "", D("1juVZf3CEvJ61j1EFxn-R7c34PdB5jgCS")],
     ["Vector Analysis, Complex Variables & Linear Algebra", "", D("1jYUJn2FfFrnJR0lJ5aCDs-W3m_LvQ_UQ")],
     ["English", "", D("1jU2gjstMn_RRff8a0QVSG4yeBo2IkpBT")],
-    ["All Sessional Courses (Lab)", "", D("1atasfu20J75DNKy1BY7MS8wofWkPC48T")],
+    ["All Sessional Courses (Lab)", "", SOON],
   ]],
   ["Level 2 Term 1", [
     ["Electronics I", "", D("1vT9zKRxAnPXhyy3pl2wgbXVXSXqQC7LY")],
@@ -113,13 +115,13 @@ const terms = [
     ["Question Bank", "", D("1EiPildLujDQCMOzDlMPgWG-kAwn1ndLB")],
   ]],
   ["Level 4 Term 1", [
-    ["Power System Analysis", "EEE-371", D("1BpqfWDYjwvRuZm1Pb_cOq3QiHQoEjgh4")],
-    ["Telecommunication Engineering", "EEE-373", D("1ImThelQ9HD1ygns5BilNNjYuifOyuITz")],
-    ["VLSI Technology", "EEE-375", D("1zM4ZPvedJuA85WsCgbqyihQRBEvD1i4c")],
-    ["Biomedical Engineering", "EEE-327", D("1pUe12n0t2eb77ikvdr2MRQ-J2kUVFmZz")],
-    ["Question Bank", "", D("194dqbR62pnTipTLr9GkiaB2tWSpNDktz")],
-    ["17 Batch Questions", "PDF", F("1t67EyrtClHW0Jyh0AKnFja1wF3KrbctU")],
-    ["18 Batch Questions", "PDF", F("1VLy8fleQCw5eEDMLNWjv081Cfa6Hw-TN")],
+    ["Power System Analysis", "EEE-371", SOON],
+    ["Telecommunication Engineering", "EEE-373", SOON],
+    ["VLSI Technology", "EEE-375", SOON],
+    ["Biomedical Engineering", "EEE-327", SOON],
+    ["Question Bank", "", SOON],
+    ["17 Batch Questions", "PDF", SOON],
+    ["18 Batch Questions", "PDF", SOON],
   ]],
   ["Level 4 Term 2", [
     ["Optoelectronics", "EEE-453", D("1J_vlw0C27YJu2uYAVcy6O3c1qQwVaqag")],
@@ -133,9 +135,9 @@ const terms = [
 const icon = t => /question/i.test(t) ? "📝" : /sessional/i.test(t) ? "🧪" : "📘";
 document.getElementById("terms").innerHTML = terms.map(([name, items]) => `
   <div class="term">
-    <div class="term-head"><h3>${name}</h3><span>${items.length ? items.length + " resources" : "Coming soon"}</span></div>
+    <div class="term-head"><h3>${name}</h3><span>${items.some(i => i[2]) ? items.filter(i => i[2]).length + " resources" : "Coming soon"}</span></div>
     ${items.length ? `<ul class="course-list">${items.map(([t, code, href]) =>
-      `<li><a href="${href}" target="_blank" rel="noopener"><span class="ic">${icon(t)}</span><span>${t}</span><span class="code">${code}</span></a></li>`).join("")}</ul>`
+      href === SOON ? `<li><div class="soon"><span class="ic">${icon(t)}</span><span>${t}</span><span class="code">Coming soon</span></div></li>` : `<li><a href="${href}" target="_blank" rel="noopener"><span class="ic">${icon(t)}</span><span>${t}</span><span class="code">${code}</span></a></li>`).join("")}</ul>`
       : `<p class="muted" style="padding:18px 22px;margin:0">Materials for this term will be added soon.</p>`}
   </div>`).join("");
 </script>
